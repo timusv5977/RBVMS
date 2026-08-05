@@ -12,6 +12,16 @@ N(u,p) = \rho \left( \frac{\partial u}{\partial t} + (u \cdot \nabla) u \right) 
 ```
 $$N(u,p) = \rho \left( \frac{\partial u}{\partial t} + (u \cdot \nabla) u \right) + \nabla p - \nabla \cdot (2 \mu \epsilon(u)) - f$$
 
+\documentclass{article}
+\usepackage{amsmath}
+\begin{document}
+\begin{center}
+\(
+\pmb{\mathcal{N}(\mathbf{u},p)=\rho\Big(\frac{\partial\mathbf{u}}{\partial t}+(\mathbf{u}\cdot\nabla)\mathbf{u}\Big)+\nabla p-\nabla\cdot\big(2\mu\varepsilon(\mathbf{u})\big)-\mathbf{f}}
+\)
+\end{center}
+\end{document}
+
 # Residual-Based Variational Multiscale (RBVMS) Formulation for Incompressible Flow
 
 ## Part II: Functional Scale Decomposition
