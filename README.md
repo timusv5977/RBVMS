@@ -466,3 +466,27 @@ $$
 \]
 
 These parameters will lead directly to the final RBVMS weak formulation and the C++ finite element implementation.
+Some text describing the equation.
+
+$$
+\mathcal{N}(\mathbf{u},p)
+=
+\rho
+\left(
+\frac{\partial\mathbf{u}}{\partial t}
++
+(\mathbf{u}\cdot\nabla)\mathbf{u}
+\right)
++
+\nabla p
+-
+\nabla\cdot
+(2\mu\epsilon(\mathbf{u}))
+-
+\mathbf{f}
+$$
+
+More text after the equation.
+
+
+
