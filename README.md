@@ -3,6 +3,10 @@
 
 ![Navier-Stokes residual](https://latex.codecogs.com/svg.image?\mathcal{N}(\mathbf{u},p)=\rho\left(\frac{\partial\mathbf{u}}{\partial%20t}+(\mathbf{u}\cdot\nabla)\mathbf{u}\right)+\nabla%20p-\nabla\cdot(2\mu\epsilon(\mathbf{u}))-\mathbf{f})
 
+<p align="center">
+  <img src="https://latex.codecogs.com/svg.image?\mathcal{N}(\mathbf{u},p)=\rho\left(\frac{\partial\mathbf{u}}{\partial%20t}+(\mathbf{u}\cdot\nabla)\mathbf{u}\right)+\nabla%20p-\nabla\cdot(2\mu\epsilon(\mathbf{u}))-\mathbf{f}" alt="Navier-Stokes residual equation">
+</p>
+
 
 
 # Residual-Based Variational Multiscale (RBVMS) Formulation for Incompressible Flow
