@@ -426,6 +426,24 @@ from the characteristic time scales of:
 
 3. Diffusion
 
+4. $$
+\mathcal{N}(\mathbf{u},p)
+=
+\rho
+\left(
+\frac{\partial\mathbf{u}}{\partial t}
++
+(\mathbf{u}\cdot\nabla)\mathbf{u}
+\right)
++
+\nabla p
+-
+\nabla\cdot
+(2\mu\epsilon(\mathbf{u}))
+-
+\mathbf f
+$$
+
 \[
 \frac{\nu}{h^2}
 \]
