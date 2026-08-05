@@ -7,6 +7,9 @@
   <img src="https://latex.codecogs.com/svg.image?\mathcal{N}(\mathbf{u},p)=\rho\left(\frac{\partial\mathbf{u}}{\partial%20t}+(\mathbf{u}\cdot\nabla)\mathbf{u}\right)+\nabla%20p-\nabla\cdot(2\mu\epsilon(\mathbf{u}))-\mathbf{f}" alt="Navier-Stokes residual equation">
 </p>
 
+```math
+N(u,p) = \rho \left( \frac{\partial u}{\partial t} + (u \cdot \nabla) u \right) + \nabla p - \nabla \cdot (2 \mu \epsilon(u)) - f
+```
 
 
 # Residual-Based Variational Multiscale (RBVMS) Formulation for Incompressible Flow
