@@ -1,21 +1,9 @@
 # RBVMS
-$$
-\mathcal{N}(\mathbf{u},p)
-=
-\rho
-\left(
-\frac{\partial\mathbf{u}}{\partial t}
-+
-(\mathbf{u}\cdot\nabla)\mathbf{u}
-\right)
-+
-\nabla p
--
-\nabla\cdot
-(2\mu\epsilon(\mathbf{u}))
--
-\mathbf f
-$$
+
+
+![Navier-Stokes residual](https://latex.codecogs.com/svg.image?\mathcal{N}(\mathbf{u},p)=\rho\left(\frac{\partial\mathbf{u}}{\partial%20t}+(\mathbf{u}\cdot\nabla)\mathbf{u}\right)+\nabla%20p-\nabla\cdot(2\mu\epsilon(\mathbf{u}))-\mathbf{f})
+
+
 
 # Residual-Based Variational Multiscale (RBVMS) Formulation for Incompressible Flow
 
