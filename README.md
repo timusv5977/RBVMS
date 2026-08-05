@@ -10,7 +10,7 @@
 ```math
 N(u,p) = \rho \left( \frac{\partial u}{\partial t} + (u \cdot \nabla) u \right) + \nabla p - \nabla \cdot (2 \mu \epsilon(u)) - f
 ```
-
+$$N(u,p) = \rho \left( \frac{\partial u}{\partial t} + (u \cdot \nabla) u \right) + \nabla p - \nabla \cdot (2 \mu \epsilon(u)) - f$$
 
 # Residual-Based Variational Multiscale (RBVMS) Formulation for Incompressible Flow
 
